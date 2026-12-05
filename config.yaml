@@ -1,0 +1,29 @@
+mode: paper
+base_currency: USD
+starting_capital: 100
+risk_per_trade: 0.005
+max_open_positions: 2
+max_position_fraction: 0.50
+paper_fee_rate: 0.001
+paper_slippage_rate: 0.001
+scan_interval_minutes: 60
+minimum_bars: 220
+
+# Keep these lists empty until every asset is independently reviewed.
+assets:
+  stocks: []
+  crypto: []
+
+strategy:
+  trend_sma: 200
+  medium_sma: 50
+  pullback_sma: 20
+  rsi_period: 14
+  rsi_min: 45
+  rsi_max: 65
+  stop_atr_multiple: 2.0
+  reward_risk: 2.0
+  max_distance_from_sma20_pct: 0.035
+
+exchanges:
+  default_crypto_exchange: binance

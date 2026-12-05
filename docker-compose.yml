@@ -1,0 +1,9 @@
+services:
+  halal-trader:
+    build: .
+    container_name: halal-trader-ai
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - ./data:/app/data
+    command: python -m app.engine
